@@ -1,0 +1,13 @@
+asset_types:
+  - server
+  - workstation
+  - cloud_vm
+  - container
+risk_mapping:
+  1: Low
+  2: Low
+  3: Medium
+  4: High
+  5: Critical
+additional_fields:
+  - alert_context

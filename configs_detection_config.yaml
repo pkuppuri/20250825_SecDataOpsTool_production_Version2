@@ -1,0 +1,6 @@
+features:
+  - severity
+  - asset_type
+  - event_type
+contamination: 0.09
+random_seed: 42

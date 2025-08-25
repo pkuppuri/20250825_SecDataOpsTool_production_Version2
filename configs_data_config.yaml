@@ -1,0 +1,4 @@
+n_events_per_ttp: 1000
+n_benign_per_ttp: 100
+output_file: "data/ocsf_logs.csv"
+random_seed: 42

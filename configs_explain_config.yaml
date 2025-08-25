@@ -1,0 +1,5 @@
+features:
+  - severity_code
+  - asset_type_code
+  - event_type_code
+random_seed: 42
